@@ -1,6 +1,10 @@
+<div align="center">
+   
 # LEAN Guardrail Protocol (LGP)
 
 > An add-on proxy protocol specification and reference architecture that enforces deterministic reasoning and safe tool execution for AI agents (harnesses).
+
+<div>
 
 **Lean Guardrail Protocol (LGP)** uses the formal theorem prover [Lean 4](https://github.com/leanprover/lean4) as a strict verification kernel, acting as a plug-and-play interception proxy between AI agents and downstream tools to guarantee deterministic guardrail enforcement without modifying the agent itself.
 
